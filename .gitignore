@@ -1,0 +1,45 @@
+# Бинарные файлы и исполняемые файлы
+*.exe
+*.out
+*.app
+server
+client
+1
+
+# Объектные файлы
+*.o
+*.obj
+*.ko
+
+# Кэш компилятора
+*.gcno
+*.gcda
+
+# Библиотеки
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+
+# Файлы сборки
+*.suo
+*.sln
+*.vcxproj*
+*.vcproj*
+
+
+# Файлы IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+
+# Файлы данных проекта
+history.txt
+*.log
+*.tmp
